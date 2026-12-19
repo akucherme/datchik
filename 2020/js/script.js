@@ -2,8 +2,8 @@
 (function () {
   var el = document.getElementById('doc_time');
   if (!el) return;
-  var months = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
-    'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  var months = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня',
+    'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
   function pad(n) { return n <= 9 ? '0' + n : String(n); }
   function tick() {
     var d = new Date();
@@ -43,7 +43,7 @@ $(function () {
   });
 })();
 
-// Smooth scroll to in-page anchors (menu "Модели").
+// Smooth scroll to in-page anchors (menu "Моделі").
 // Links that open a modal or move a carousel are left to Bootstrap.
 (function () {
   var V = 0.1; // smaller = faster
